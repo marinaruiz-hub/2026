@@ -1,0 +1,7 @@
+let Prego = parseInt(prompt("Digite a quantidade atual de pregos no estoque"));
+let quantidadeMinima = 500;
+
+if (Prego < quantidadeMinima){
+    let quantidadeFaltando = quantidadeMinima - Prego;
+    alert(`A quantidade de pregos a ser comprada é de ${quantidadeFaltando}`)
+}
